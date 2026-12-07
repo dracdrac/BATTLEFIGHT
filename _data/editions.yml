@@ -13,14 +13,25 @@
           name : Large Font
         - id : BL
           name : BorderLess
+    - id : alpha2
+      year : 2026
+      icon : /assets/img/footer-icons/alpha2.svg
+      cards : cartes-BF01-alpha
+      illu-dir : /cartes/illu/BF01-alpha2/
+      treatments :
+        - id : ST
+          name : STandard
     - id : beta
       year : 2026
       icon : /assets/img/footer-icons/beta.svg
-      cards : cartes-BF01-alpha
+      cards : cartes-BF01-beta
       illu-dir : /cartes/illu/BF01-beta/
       treatments :
         - id : ST
           name : STandard
+        - id : DB
+          name : Debug
+
 - id : BASIC_TECHNIQUES
   current-version : 1
   versions :
