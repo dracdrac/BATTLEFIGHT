@@ -1,7 +1,61 @@
 
 ici l'idée c'est de lister toutes les mécaniques auxquelles ont pense et qui nous permettraient de se projeter sur les futures éditions.
+Les collections de 5 cartes se trouvent plus bas.
 
 # Mécaniques
+
+## Procrastiner
+/differer/reporter
+
+Procrastiner X : mettre X cartes de sa main sous sa pioche
+
+ex : remettre a plus tard : procrastiner 2 / piocher 3
+
+## Retarder
+mettre une carte en jeu sous la pioche de son/sa propriétaire
+
+Pas maintenant : Défausser 1 / Retarder 1
+
+## Stocker X
+
+Mettre X cartes de sa défausse / ou main / ou pioche face cachée en pile en jeu
+N'importe qui peut déstabiliser la pile pour que la personne a qui est la pile la récupère dans sa main
+
+## Taille de main max = X
+
+Si vous devez recevoir des cartes et que vous en avez plus de X, défaussez des carte jusqu'a en avoir X en main.
+
+
+## infinite
+pour l'édition parodique?
+
+Distance / Défausser 4 / Blesser infini
+
+Défausser 2 / Bloquer infini
+
+Défausser 4 / Piocher la pioche
+
+Défausser 2 / Déstabiliser infini
+
+Défausser 2 / Se déplacer infini
+
+## Stable > effet
+
+Epee de Damocles :
+Stable 2 / Blesser 4
+
+Variante
+Stable 2 / càc / Blesser 5
+
+Stable 1 / Bloquer 5 ?
+
+## Récupérer X
+
+Mettre X cartes de sa défausse sur la pioche 
+
+## imparable
+
+A son prochain tour, les bloquer de l'adversaire sont égal à zéro
 
 ## légèreté +/- X
 
@@ -30,11 +84,15 @@ L'effet cacher fait arriver la carte face cachée. (a voir si c'est bien pck y'a
 
 L'effet retourner permet de mettre face cacher une carte face visible et face visible une carte face cachee
 
+## défausser sur la pioche
+
 ## défausser sous la pioche
 
 Condition de défausse moins contraignante, fait mettre des cartes de sa main sous la pioche dans lordre de son choix
 
 ## Meuler X
+
+si une personne doit meuler X et qu'il n'y a pas X carte dans la pioche, alors iel meule toute ses cartes et ça ne déclenche pas le mélange de la pioche.
 
 Consiste à mettre X cartes depuis sa pioche dans la défausse. 
 
@@ -48,17 +106,22 @@ L'adversaire a Meuler 4
 
 Permet de passer au dessus de l'adversaire lors de déplacements (on ne peut pas s'arrêter sur une case adverse). Rajoute distance +1.
 
-## Exiler X
+## Exiler X / Défausser à jamais X
 
-Permet de sortir de la partie X cartes de sa défausse
+Permet de sortir de la partie X cartes de sa défausse.
 
 ## Réveler 
 
-Jouer avec sa main révélée. 
+Montrer sa main à l'adversaire.
 Peut autant être utilisé contre l'adversaire avec un "l'adversaire a", ou à soit même en tant que coût. 
 Ex :
 
 sincérité : Piocher 3 / reveler
+
+lire dans les pensées :
+piocher 1
+l'adv a révéler
+rejouer
 
 ## Remémorer X
 
@@ -160,6 +223,20 @@ On pourrait ainsi introduire le mot clef "Reprendre" ou "Récupérer". Une versi
 | Blesser 7 | 
 | Reprendre | 
 
+maj 29/09/2026 : cest une tour 5 a cause des rejouer données a l'adversaire. La mécanique de reprendre est tres forte.
+Mais le double rejouer est pas tres pratique, sachant qu'une fois les effets passés, c'est a l'adversaire de jouer. 
+pourquoi pas tenter:
+
+| Fusil Formique  | 
+| :--------------- |
+| Défausser 1 | 
+| L'adversaire a : Rejouer|
+| Distance  |
+| Blesser 5 | 
+| Reprendre | 
+
+ça devient une boule de feu. c'est moins bien car tu donne un tour a l'adv et il peut déjouer tes plans, mais tu récupères la carte si tu réussit.
+
 ## Situels
 
 Les situels sont des cartes qui on un effet dans un certain rayon autour d'un point. Ca permet d'avoir une meilleure exploitation du terrain.
@@ -176,7 +253,51 @@ Marquer revient à pauser un jeton sur une case adjacente. Ensuite tout les rayo
 
 
 
+# Collections de 5 cartes
 
+## Sacrifice
+
+- Attaque : CàC / Se Blesser 2 / Blesser 5
+- Défense : Se Blesser 1 / l'adv a : Attaque Interdite / Stable 3
+- Rhétorique : Se Blesser 1 / L'adversaire a : Défausser 2
+- Concentration : Distance / Se Blesser 1 / Piocher 4
+- Déplacement : Se Blesser 1 / Se déplacer 3
+
+
+## Imparable
+
+- Attaque : Distance / Imparable / Blesser 4
+- Défense : Bloquer 2 / Imparable / Blesser 2
+- Rhétorique : Défausser 1 / L'adversaire a Défausser 1 / Imparable / Blesser 2
+- Concentration : Piocher 2 / Imparable / L'adversaire a Se Blesser 2
+- Déplacement : Se déplacer 1 / càc / imparable / Blesser 2
+
+## Engageur
+une carte engagée annule ses effets permanents, elle peut être désengagée avec destab
+
+- Attaque : Distance / blesser 3 / engager 1
+- Défense : Bloquer 2 / engager 1
+- Rhétorique : Engager 2 /  Rejouer
+- Concentration : Piocher 2 / Distance / Engager 1
+- Déplacement : Se déplacer 2 / càc / Engager 1
+
+## Meule 
+Meuler = mettre X carte de sa pioche dans la défausse
+
+- Attaque : Distance / Meuler 1 / Blesser 3
+- Défense : Meuler 2 / Bloquer 4
+- Rhétorique : L'adversaire à : Meuler 2 /  Rejouer
+- Concentration : Meuler 1 / Piocher 3
+- Déplacement : Meuler 1 / Se déplacer 3
+
+## Récupérer
+Récupérer = mettre X cartes de sa défausser sur sa pioche
+
+- Attaque : Distance / Récupérer 1 / Blesser 3
+- Défense : Récupérer 1 / Bloquer 2
+- Rhétorique : L'adversaire à défausser 1 / Récupérer 2
+- Concentration : Récupérer 1 / Piocher 2
+- Déplacement : Meuler 1 / Se déplacer 3
 
 
 
