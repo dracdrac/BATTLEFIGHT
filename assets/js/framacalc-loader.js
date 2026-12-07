@@ -101,7 +101,7 @@ function createCard(data, container){
   let number = data['ID'].trim().padStart(2, '0');
   let title = data['TITLE'].trim();
   let type = data['TYPE'].trim();
-  let illuSrc = ILLU_DIR + number + '.jpg';
+  let illuSrc = ILLU_DIR + number + ILLU_EXT;
   let stepsClasses =  data['STEPS'].trim();
   let stepsLayout =  data['STEPS'].trim().split(' ');
 

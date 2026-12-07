@@ -31,7 +31,7 @@
 
 {% assign title = card.TITLE | strip %}
 {% assign type = card.TYPE | strip %}
-{% assign illu_src = version_obj.illu-dir | append: number | append: '.jpg' %}
+{% assign illu_src = version_obj.illu-dir | append: number | append: version_obj.illu-ext %}
 {% assign steps_classes = card.STEPS | strip %}
 {% assign steps_layout = card.LAYOUT | strip %}
 

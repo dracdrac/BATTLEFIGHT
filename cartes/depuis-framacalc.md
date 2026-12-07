@@ -13,12 +13,14 @@ Cet outil est utilisé en interne pour créer les cartes. Les différentes carte
 {% assign version = page.cards_version | default: edition_obj.current-version %}
 {% assign version_obj = edition_obj.versions | where: 'id', version | first %}
 {% assign illu_dir = version_obj.illu-dir %}
+{% assign illu_ext = version_obj.illu-ext %}
 
 <script>
 const EDITION = "{{edition}}";
 const VERSION = "{{version}}";
 const TREATMENT = "{{site.default_treatment}}";
 const ILLU_DIR = "{{illu_dir}}";
+const ILLU_EXT = "{{illu_ext}}";
 </script>
 
 <script src="/assets/js/framacalc-loader.js"></script>
