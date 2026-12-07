@@ -6,6 +6,7 @@
       icon : /assets/img/footer-icons/alpha.svg
       cards : cartes-BF01-alpha
       illu-dir : /cartes/illu/BF01-alpha/
+      set-size : 100
       treatments :
         - id : ST
           name : STandard
@@ -18,6 +19,7 @@
       icon : /assets/img/footer-icons/alpha2.svg
       cards : cartes-BF01-alpha
       illu-dir : /cartes/illu/BF01-alpha2/
+      set-size : 100
       treatments :
         - id : ST
           name : STandard
@@ -26,6 +28,7 @@
       icon : /assets/img/footer-icons/beta.svg
       cards : cartes-BF01-beta
       illu-dir : /cartes/illu/BF01-beta/
+      set-size : 50
       treatments :
         - id : ST
           name : STandard
