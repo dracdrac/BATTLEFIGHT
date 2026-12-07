@@ -9,9 +9,9 @@ cards_version: beta
 Cet outil est utilisé en interne pour créer les cartes. Les différentes cartes sont définies dans un tableur [Framacalc](https://framacalc.org/), le code de ce tableur peut être entré ci-dessous pour afficher les cartes. (Le code du tableur est ce qui est indiqué à la fin de l'url : `https://lite.framacalc.org/[code-a-entrer]`).
 
 {% assign edition = page.cards_edition %}
-{% assign edition_obj = site.data.editions | find: 'id', edition | first %}
+{% assign edition_obj = site.data.editions | where: 'id', edition | first %}
 {% assign version = page.cards_version | default: edition_obj.current-version %}
-{% assign version_obj = edition_obj.versions | find: 'id', version | first %}
+{% assign version_obj = edition_obj.versions | where: 'id', version | first %}
 {% assign illu_dir = version_obj.illu-dir %}
 
 <script>
