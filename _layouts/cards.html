@@ -65,7 +65,7 @@
       </form>
     </aside>
       <div class="cards">
-    {% assign lastindex = version_obj.set-size | default: 10 | minus: 1 %}
+    {% assign lastindex = version_obj.set-size | default: 1 | minus: 1 %}
     {% for i in (0..lastindex) %}
     {% assign n = i | prepend: '00' | slice: -2, 2 %}
     <div class="card-container">{% include card.html e=page.cards_edition v=page.cards_version n=n %}</div>

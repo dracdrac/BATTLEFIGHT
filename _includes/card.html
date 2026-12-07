@@ -19,7 +19,11 @@
 {% assign version_obj = edition_obj.versions | where: 'id', version | first %}
 
 {% assign number = include.n %}
-{% assign card = site.data[version_obj.cards] | where: 'ID', number | first %}
+
+{% assign number_without_leading_zero = number | plus: 0 %}
+{% assign card_without_leading_zero = site.data[version_obj.cards] | where: 'ID', number_without_leading_zero | first %}
+
+{% assign card = site.data[version_obj.cards] | where: 'ID', number | first | default: card_without_leading_zero %}
 
 {% assign treatment = include.t | default : site.default_treatment  %}
 
