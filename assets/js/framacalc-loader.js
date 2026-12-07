@@ -103,6 +103,7 @@ function createCard(data, container){
   let type = data['TYPE'].trim();
   let illuSrc = ILLU_DIR + data['ID'].trim() + '.jpg';
   let stepsClasses =  data['STEPS'].trim();
+  let stepsLayout =  data['STEPS'].trim().split(' ');
 
 
   clone.querySelector(".title").innerHTML = title;
@@ -122,9 +123,10 @@ function createCard(data, container){
 
   for(let i=0; i<stepsClasses.length; i++){
       let stepClass = stepsClasses[i];
+      let stepGrow = stepsLayout[i] || 1;
       let stepText = data['STEP'+(i+1)].trim();
 
-      createStep(stepText, stepClass, clone.querySelector(".steps"));
+      createStep(stepText, stepClass, stepGrow, clone.querySelector(".steps"));
   }
 
   container.appendChild(clone);
@@ -132,12 +134,12 @@ function createCard(data, container){
 
 
 
-function createStep(stepText, stepClass, container){
+function createStep(stepText, stepClass, stepGrow, container){
   let stepTemplate = document.querySelector("#step-template");
   const CLASSES = {'C':'condition','E':'effet','I':'intervention','P':'permanente'};
   let clone = document.importNode(stepTemplate.content, true);
   clone.querySelector('.step').classList.add(CLASSES[stepClass]);
-
+  clone.querySelector('.step').dataset.grow = stepGrow;
   stepText = stepText.replace('Attaque', '<span class="inline-type attaque">Attaque</span>');
   stepText = stepText.replace('Défense', '<span class="inline-type defense">Défense</span>');
   stepText = stepText.replace('Déplacement', '<span class="inline-type deplacement">Déplacement</span>');

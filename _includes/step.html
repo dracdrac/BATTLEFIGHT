@@ -8,6 +8,7 @@
 {% assign class = 'intervention' %}
 {% endif %}
 {% assign text = include.text %}
+{% assign grow = include.grow | default:1 %}
 
 {% assign text = text | replace: 'Attaque', '<span class="inline-type attaque">Attaque</span>' %}
 {% assign text = text | replace: 'Défense', '<span class="inline-type defense">Défense</span>' %}
@@ -17,6 +18,6 @@
 
 
 
-<div class="step {{class}}">
+<div class="step {{class}}" data-grow="{{grow}}">
   <div class="step-text">{{text}}</div>
 </div>
