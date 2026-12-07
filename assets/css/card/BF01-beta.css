@@ -102,7 +102,8 @@
     left:calc(var(--bleed) + 3mm);
     width:calc(var(--width) - 6mm);
     height: 30mm;
-    
+    display: flex;
+    flex-direction: column;
     /* tmp debug */
     outline:1px solid orange;
 }
@@ -111,14 +112,20 @@
     /* Geometry */
     position: relative;
     width:100%;
-    
+        flex-grow: 1;    
     /* tmp debug */
     outline:1px solid pink;
 
 }
 
+
 .card[data-edition="BF01"][data-version="beta"] .step.step>.step-text{
- 
+        /* Geometry */
+    position: absolute;
+    width: 100%;
+    top:50%;
+    translate: 0 -50%;
+
     /* tmp debug */
     outline:1px solid blue;
 
