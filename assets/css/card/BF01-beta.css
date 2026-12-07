@@ -5,9 +5,11 @@
     --height: 3.5in;
     
     /* Font */
-    font-size:9pt;
+    font-size:10pt;
     color:black;
     text-align: center;
+    font-family: 'Archivo Narrow';
+
  }
 
 .card[data-edition="BF01"][data-version="beta"]>.content {
@@ -62,18 +64,20 @@
 .card[data-edition="BF01"][data-version="beta"]>.content>.header>.title {
     /* Geometry */
     position: absolute;
-    top:3mm;
+    top:2.5mm;
     width:100%;
 
 
     /* Text */
+    font-size:12pt;
+    
     line-height: 1em;
 }
 
 .card[data-edition="BF01"][data-version="beta"]>.content>.header>.type {
     /* Geometry */
     position: absolute;
-    bottom:0;
+    bottom:1mm;
     width:100%;
 
     /* Text */
@@ -158,7 +162,7 @@
 .card[data-edition="BF01"][data-version="beta"]>.content>.footer{
     /* Geometry */
     position: absolute;
-    bottom:calc(var(--bleed) + 1mm);
+    bottom:calc(var(--bleed) + 1.5mm);
     left:calc(var(--bleed) + 3mm);
     width:calc(var(--width) - 6mm);
     height:1mm;
