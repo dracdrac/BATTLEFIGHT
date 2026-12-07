@@ -103,7 +103,7 @@ function createCard(data, container){
   let type = data['TYPE'].trim();
   let illuSrc = ILLU_DIR + number + ILLU_EXT;
   let stepsClasses =  data['STEPS'].trim();
-  let stepsLayout =  data['STEPS'].trim().split(' ');
+  let stepsLayout =  data['LAYOUT'].trim().split(' ');
 
 
   clone.querySelector(".title").innerHTML = title;

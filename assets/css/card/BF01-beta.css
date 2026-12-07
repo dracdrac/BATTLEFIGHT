@@ -120,6 +120,24 @@
     line-height: 1em;
 }
 
+/* Step layout */
+
+.card[data-edition="BF01"][data-version="beta"] .step[data-grow="1"]{
+    flex-grow: 1;
+}
+.card[data-edition="BF01"][data-version="beta"] .step[data-grow="2"]{
+    flex-grow: 2;
+}
+.card[data-edition="BF01"][data-version="beta"] .step[data-grow="3"]{
+    flex-grow: 3;
+}
+.card[data-edition="BF01"][data-version="beta"] .step[data-grow="4"]{
+    flex-grow: 4;
+}
+.card[data-edition="BF01"][data-version="beta"] .step[data-grow="5"]{
+    flex-grow: 5;
+}
+
 
 /* Step with br */
 
@@ -131,31 +149,6 @@
     /* Geometry */
 }
 
-
-/* Step with Target */
-
-.card[data-edition="BF01"][data-version="beta"] .step:has(sup){
-    /* Geometry */
-
-    
-}
-
-.card[data-edition="BF01"][data-version="beta"] .step>.step-text sup {
-    /* Geometry */
-
-    /* Text */
-}
-
-
-/* Small */
-
-.card[data-edition="BF01"][data-version="beta"] .steps small {
-    font-size: inherit;
-}
-
-.card[data-edition="BF01"][data-version="beta"] .steps small small{
-    font-size: inherit;
-}
 
 /******************************/
 /*           FOOTER           */
