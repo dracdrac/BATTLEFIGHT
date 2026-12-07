@@ -30,7 +30,6 @@
       {% assign version = page.cards_version | default: edition_obj.current-version %}
       {% assign version_obj = edition_obj.versions | where: 'id', version  | first %}
       {% assign treatment = page.cards_treatment | default: site.default_treatment %}
-      <p>DEBUG {{page.cards_version}} {{version_obj.id}} {{version_obj.cards}} {{version_obj.set-size}}</p>
       <form action="#" onsubmit="return false;">
         <button type="submit" disabled style="display: none" aria-hidden="true"></button>
         <fieldset>

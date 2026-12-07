@@ -98,10 +98,10 @@ function createCard(data, container){
   let edition = EDITION;
   let version = VERSION;
   let treatment = TREATMENT;
-  let number = data['ID'].trim();
+  let number = data['ID'].trim().padStart(2, '0');
   let title = data['TITLE'].trim();
   let type = data['TYPE'].trim();
-  let illuSrc = ILLU_DIR + data['ID'].trim() + '.jpg';
+  let illuSrc = ILLU_DIR + number + '.jpg';
   let stepsClasses =  data['STEPS'].trim();
   let stepsLayout =  data['STEPS'].trim().split(' ');
 

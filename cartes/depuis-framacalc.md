@@ -3,7 +3,7 @@ title: Cartes depuis framacalc
 description : Outil utilisé pour développer un set
 layout: cards
 cards_edition: BF01
-cards_version: alpha
+cards_version: beta
 ---
 
 Cet outil est utilisé en interne pour créer les cartes. Les différentes cartes sont définies dans un tableur [Framacalc](https://framacalc.org/), le code de ce tableur peut être entré ci-dessous pour afficher les cartes. (Le code du tableur est ce qui est indiqué à la fin de l'url : `https://lite.framacalc.org/[code-a-entrer]`).
