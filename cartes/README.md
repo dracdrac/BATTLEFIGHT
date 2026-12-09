@@ -14,4 +14,13 @@ Anciennes versions :
 * [Cartes de la alpha](BF01-alpha)
 * [Cartes de la alpha2](BF01-alpha2)
 
+Proposition de dos : 
+
+<div class="card-container">
+
+{% include card-back.html %}
+
+</div>
+
+
 
