@@ -16,11 +16,7 @@ Anciennes versions :
 
 Proposition de dos : 
 
-<div class="card-container">
-
-{% include card-back.html %}
-
-</div>
+<div class="card-container"> {% include card-back.html %} </div>
 
 
 
