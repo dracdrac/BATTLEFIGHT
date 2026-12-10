@@ -105,6 +105,7 @@
     width:100%;
 
     /* Text */
+    
     font-size: 6pt;
     line-height: 1em;
     
@@ -141,16 +142,21 @@
     position: absolute;
     width: 100%;
     top:50%;
-    translate: 0 -50%;
+    translate: 0 calc(-50% - .5mm);
 
 
     /* Text */
-    line-height: 1em;
+    line-height: .7em;
+}
+.card[data-edition="BF01"][data-version="beta"] .step>.step-text small{
+    font-size: 6pt;
+    text-transform: uppercase;
 }
 
 .card[data-edition=BF01][data-version=beta] .step.intervention>.step-text{
     color:white;
 }
+
 /* Step layout */
 
 .card[data-edition="BF01"][data-version="beta"] .step[data-grow="1"]{
