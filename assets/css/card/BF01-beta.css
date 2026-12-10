@@ -222,4 +222,14 @@
     border-bottom: 2px solid red;
 }
 
+.card[data-edition="BF01"][data-version="beta"][data-treatment="DB"] .step {
+
+    background: rgba(255,255,255,0.6)
+}
+
+.card[data-edition="BF01"][data-version="beta"][data-treatment="DB"] .step.intervention {
+
+    background: rgba(0,0,0,0.6)
+}
+
 
