@@ -142,15 +142,19 @@
     position: absolute;
     width: 100%;
     top:50%;
-    translate: 0 calc(-50% - .5mm);
+    translate: 0 calc(-50%);
 
 
     /* Text */
-    line-height: .7em;
+    line-height: .5em;
 }
 .card[data-edition="BF01"][data-version="beta"] .step>.step-text small{
     font-size: 6pt;
     text-transform: uppercase;
+    margin:0;
+        position: relative;
+
+top:-0.5mm;
 }
 
 .card[data-edition=BF01][data-version=beta] .step.intervention>.step-text{
