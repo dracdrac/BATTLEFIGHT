@@ -1,3 +1,5 @@
+
+
 .card[data-edition="BF01"][data-version="beta"] {
     /* Vars */
     --bleed: 3mm;
@@ -27,6 +29,15 @@
 
 .basic-tech[data-edition="BF01"][data-version="beta"] .content{
    
+}
+
+/*******************************/
+/*      PLUS SIGN             */
+/****************************/
+
+.card[data-edition="BF01"][data-version="beta"] .plus {
+    display: inline-block;
+    translate : 0 -.07em;   
 }
 
 /******************************/
