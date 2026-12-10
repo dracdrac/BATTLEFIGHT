@@ -1,3 +1,5 @@
+
+
 .card[data-edition="BF01"][data-version="beta"] {
     /* Vars */
     --bleed: 3mm;
@@ -22,8 +24,26 @@
 }
 
 /******************************/
+/*       TECH DE BASE         */
+/******************************/
+
+.basic-tech[data-edition="BF01"][data-version="beta"] .content{
+   
+}
+
+/*******************************/
+/*      PLUS SIGN             */
+/****************************/
+
+.card[data-edition="BF01"][data-version="beta"] .plus {
+    display: inline-block;
+    translate : 0 -.07em;   
+}
+
+/******************************/
 /*       BACK                */
 /******************************/
+
 
 .cardback[data-edition="BF01"][data-version="beta"] .backtitle {
  position: absolute;
@@ -66,7 +86,7 @@
 /*          HEADER            */
 /******************************/
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header {
+.card[data-edition="BF01"][data-version="beta"] .content>.header {
     /* Geometry */
     position: absolute;
     top:var(--bleed);
@@ -76,7 +96,7 @@
     z-index: 1;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header>.title {
+.card[data-edition="BF01"][data-version="beta"] .content>.header>.title {
     /* Geometry */
     position: absolute;
     top:2.5mm;
@@ -89,13 +109,14 @@
     line-height: 1em;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header>.type {
+.card[data-edition="BF01"][data-version="beta"] .content>.header>.type {
     /* Geometry */
     position: absolute;
     bottom:1mm;
     width:100%;
 
     /* Text */
+    
     font-size: 6pt;
     line-height: 1em;
     
@@ -106,7 +127,7 @@
 /******************************/
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.steps{
+.card[data-edition="BF01"][data-version="beta"] .content>.steps{
     /* Geometry */
     position: absolute;
     bottom:calc(var(--bleed) + 3mm);
@@ -132,16 +153,25 @@
     position: absolute;
     width: 100%;
     top:50%;
-    translate: 0 -50%;
+    translate: 0 calc(-50%);
 
 
     /* Text */
-    line-height: 1em;
+    line-height: .5em;
+}
+.card[data-edition="BF01"][data-version="beta"] .step>.step-text small{
+    font-size: 6pt;
+    text-transform: uppercase;
+    margin:0;
+        position: relative;
+
+top:-0.5mm;
 }
 
 .card[data-edition=BF01][data-version=beta] .step.intervention>.step-text{
     color:white;
 }
+
 /* Step layout */
 
 .card[data-edition="BF01"][data-version="beta"] .step[data-grow="1"]{
@@ -177,7 +207,7 @@
 /******************************/
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer{
+.card[data-edition="BF01"][data-version="beta"] .content>.footer{
     /* Geometry */
     position: absolute;
     bottom:calc(var(--bleed) + 1.5mm);
@@ -201,12 +231,12 @@
 
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer .treatment,
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer .version {
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .treatment,
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .version {
   margin-left:.5mm;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer * {
+.card[data-edition="BF01"][data-version="beta"] .content>.footer * {
     display: flex;
     align-items: center;
     gap:.15em;
