@@ -22,8 +22,17 @@
 }
 
 /******************************/
+/*       TECH DE BASE         */
+/******************************/
+
+.basic-tech[data-edition="BF01"][data-version="beta"] .content{
+   
+}
+
+/******************************/
 /*       BACK                */
 /******************************/
+
 
 .cardback[data-edition="BF01"][data-version="beta"] .backtitle {
  position: absolute;
@@ -66,7 +75,7 @@
 /*          HEADER            */
 /******************************/
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header {
+.card[data-edition="BF01"][data-version="beta"] .content>.header {
     /* Geometry */
     position: absolute;
     top:var(--bleed);
@@ -76,7 +85,7 @@
     z-index: 1;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header>.title {
+.card[data-edition="BF01"][data-version="beta"] .content>.header>.title {
     /* Geometry */
     position: absolute;
     top:2.5mm;
@@ -89,7 +98,7 @@
     line-height: 1em;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.header>.type {
+.card[data-edition="BF01"][data-version="beta"] .content>.header>.type {
     /* Geometry */
     position: absolute;
     bottom:1mm;
@@ -106,7 +115,7 @@
 /******************************/
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.steps{
+.card[data-edition="BF01"][data-version="beta"] .content>.steps{
     /* Geometry */
     position: absolute;
     bottom:calc(var(--bleed) + 3mm);
@@ -177,7 +186,7 @@
 /******************************/
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer{
+.card[data-edition="BF01"][data-version="beta"] .content>.footer{
     /* Geometry */
     position: absolute;
     bottom:calc(var(--bleed) + 1.5mm);
@@ -201,12 +210,12 @@
 
 
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer .treatment,
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer .version {
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .treatment,
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .version {
   margin-left:.5mm;
 }
 
-.card[data-edition="BF01"][data-version="beta"]>.content>.footer * {
+.card[data-edition="BF01"][data-version="beta"] .content>.footer * {
     display: flex;
     align-items: center;
     gap:.15em;
