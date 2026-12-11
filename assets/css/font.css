@@ -39,3 +39,12 @@
 
 }
 
+@font-face {
+    font-family: 'SinkinSans';
+    src: url('../font/SinkinSans-500Medium.woff2') format('woff2'),
+        url('../font/SinkinSans-500Medium.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
