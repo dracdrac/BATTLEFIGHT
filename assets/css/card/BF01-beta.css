@@ -37,7 +37,9 @@
 
 .card[data-edition="BF01"][data-version="beta"] .plus {
     display: inline-block;
-    translate : 0 -.07em;   
+    translate : 0 -.1em;
+    scale: 1.3;
+    margin: 0 .1em;
 }
 
 /******************************/
