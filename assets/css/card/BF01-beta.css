@@ -165,7 +165,7 @@
     margin:0;
         position: relative;
 
-top:-0.5mm;
+top:-1mm;
 }
 
 .card[data-edition=BF01][data-version=beta] .step.intervention>.step-text{
@@ -223,8 +223,11 @@ top:-0.5mm;
     /* Text */
     line-height: 1em;
     color:white;
-    font-family: 'Archivo Narrow';
-    font-size:4pt;
+    font-family: 'SinkinSans';
+    text-transform: uppercase;
+        letter-spacing: .05em;
+
+    font-size:3.5pt;
 }
 
 
@@ -242,6 +245,17 @@ top:-0.5mm;
     gap:.15em;
 }
 
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .treatment,
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .version{
+    display: none;
+}
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .copyright
+{
+    color: rgba(0,0,0,0)
+}
+.card[data-edition="BF01"][data-version="beta"] .content>.footer .copyright .year{
+    color: rgba(255, 255, 255, 1)
+}
 
 /******************************/
 /*           VARIANT DB       */
